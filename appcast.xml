@@ -8,6 +8,15 @@
 
     <!-- 发布新版本时，请将新的 item 插在这里，并保留下方的历史 item。 -->
     <item>
+      <title>Version 0.5.0 alpha (Build 1022)</title><link>https://nsloon.app</link>
+      <sparkle:version>1022</sparkle:version><sparkle:shortVersionString>0.5.0(1022)</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1022</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>Tailscale 组网</h3><ul><li>新增 Tailscale 节点，支持浏览器登录或 Auth Key 授权。可通过 MagicDNS 和子网路由访问组网设备，也可使用其他设备作为出口。</li><li>支持允许组网设备访问 Mac 上的服务，或将 Mac 设为出口节点。运行状态页可查看在线设备、连接方式和 MagicDNS 规则。</li><li>启用 MagicDNS 自动规则后，对应设备的 IP 地址会自动纳入隧道路由。改善自定义 DERP 中继的证书校验、IPv6 地址和 STUN 探测兼容性。</li></ul><h3>代理协议与 DNS</h3><ul><li>XHTTP：VLESS、VMess AEAD 和 Trojan 新增 XHTTP 传输，支持 HTTP/1.1、HTTP/2 和 HTTP/3，并可配置独立下行、XMUX 连接复用和自定义请求参数。</li><li>gRPC：VLESS、VMess 和 Trojan 新增 gRPC 传输，支持 gun 和 multi 模式、TCP 和 UDP 转发，以及 HTTP/2 连接复用。</li><li>VLESS Encryption：支持 native、xorpub 和 random 模式，可搭配 TLS 或 REALITY 使用。</li><li>Snell 与 Mieru：新增 Snell v4/v5 和 Mieru 节点，支持导入 snell:// 和 mierus:// 链接。Snell v5 支持专用 QUIC 转发，Mieru 支持 UDP over TCP 和自定义流量模式。</li><li>Hysteria 2：新增 Gecko 混淆，可在节点编辑页选择，也可通过分享链接导入。</li><li>Host 映射：域名映射到另一个域名时，可用 server= 指定解析目标域名的 DNS 服务器。</li></ul><h3>macOS 体验与性能</h3><ul><li>优化隧道内 DIRECT 的 TCP 上传和下载，通过批量收发减少数据复制，覆盖本机回环和常规直连。</li><li>菜单栏图标和网速现随 macOS 的多屏焦点状态显示。主窗口和菜单栏的策略组测速结果按节点更新，减少列表整页刷新。</li><li>配置文件可在 Finder 中直接定位，改善外部编辑和重命名后的配置监听。关闭 VPN 时若系统代理恢复失败，可选择「重启 Loon 修复」。</li><li>节点右键支持测速、udp 测速、General 脚本的运行。</li></ul>]]></description>
+      <pubDate>Sun, 29 Nov 2026 15:57:47 -0000</pubDate>
+      <enclosure url="https://github.com/Loon0x00/Loon4Mac/releases/download/0.5.0(1022)/Loon-0.5.0-beta-1022.dmg" length="65082415" type="application/octet-stream" sparkle:edSignature="1WylH7JZ2AQkZd18TKTFFLZojWMopwQW7o3ReAUur4cIJ9nEPWXAnVA8Xd2iIZW3KeFDRUjJH5a1Wtt9NoNxCw=="/>
+    </item>
+    <item>
       <title>Version 0.5.0 alpha (Build 1011)</title><link>https://nsloon.app</link>
       <sparkle:version>1011</sparkle:version><sparkle:shortVersionString>0.5.0(1011)</sparkle:shortVersionString>
       <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1011</sparkle:releaseNotesLink>
