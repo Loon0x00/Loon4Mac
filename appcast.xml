@@ -8,6 +8,15 @@
 
     <!-- 发布新版本时，请将新的 item 插在这里，并保留下方的历史 item。 -->
     <item>
+      <title>Version 0.5.0 alpha (Build 1023)</title><link>https://nsloon.app</link>
+      <sparkle:version>1023</sparkle:version><sparkle:shortVersionString>0.5.0(1023)</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1023</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>重新设计 Wi-Fi 共享。 在「网关 → Wi-Fi 共享」可设置 HTTP 和 SOCKS5 端口、外部流量 MITM，并查看和复制当前监听地址。支持通过 Wi-Fi 和以太网共享，网络变化后会自动更新监听地址。</li><li>新增共享设备详情。 可查看在线设备的当前连接数、上传和下载流量，并在当前共享会话中为设备改名或更换图标。</li><li>改进节点和策略组操作。 两处统一使用节点右键菜单，可查看节点信息、测速和运行节点脚本。测速结果会直接更新到节点卡片。</li><li>Tailscale 支持发布 IPv4 和 IPv6 子网路由。 运行状态页可查看子网路由与直连或 DERP 中继状态，并对在线设备执行 Ping。</li><li>扩展 XHTTP 代理链支持。 VLESS、VMess 和 Trojan 可通过 HTTP/1.1、HTTP/2 或 HTTP/3 在代理链中转发 TCP 和 UDP，支持独立下行。改进 XHTTP 和 gRPC 的链内连接复用，并修复部分 XHTTP 节点连接超时的问题。</li><li>Host Map 支持一对多。 可将一个域名或 IP 映射到多个 IPv4、IPv6 地址，也可为域名、域名别名的目标或指定 Wi-Fi 配置多个 DNS 服务器。</li><li>改进启动与配置切换。 修复辅助工具检查超时可能导致启动引导卡住的问题，并改进从菜单栏切换配置或导入配置后的生效流程。</li><li>更新内置配置示例，补齐 include-tun、Host Map 一对多、XHTTP、gRPC、OpenSnell、Mieru 和 Tailscale 的用法。优化 Hysteria2 和 HTTP/3 传输，修复 OpenSnell 大块 TCP 写入失败以及 Tailscale、WireGuard 密钥切换时可能丢包的问题</li></ul>]]></description>
+      <pubDate>Thu, 03 Dec 2026 13:22:36 -0000</pubDate>
+      <enclosure url="https://github.com/Loon0x00/Loon4Mac/releases/download/0.5.0(1023)/Loon-0.5.0-beta-1023.dmg" length="65399378" type="application/octet-stream" sparkle:edSignature="r6IycjbOH5oQzXGRcTzgRy+sqJ+kdam6pcODO9hoNrF4Re1X8lcZrGAekZYYRwLXqDuZErCzErAY2g2vYzaNAQ=="/>
+    </item>
+    <item>
       <title>Version 0.5.0 alpha (Build 1022)</title><link>https://nsloon.app</link>
       <sparkle:version>1022</sparkle:version><sparkle:shortVersionString>0.5.0(1022)</sparkle:shortVersionString>
       <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1022</sparkle:releaseNotesLink>
