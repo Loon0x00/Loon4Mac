@@ -8,6 +8,15 @@
 
     <!-- 发布新版本时，请将新的 item 插在这里，并保留下方的历史 item。 -->
     <item>
+      <title>Version 0.6.0 alpha (Build 1029)</title><link>https://nsloon.app</link>
+      <sparkle:version>1029</sparkle:version><sparkle:shortVersionString>0.6.0(1029)</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1029</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>CLI 和 MCP：在「更多 → Loon CLI」可安装 loon-cli，用于查询 VPN 状态、校验配置、预匹配规则和查询 DNS。启用对应权限后，还可启停 VPN、切换配置、选择策略、测试节点和策略组、查询和控制请求记录。新增本机 MCP 接入，支持 Codex、Claude Code 等客户端，默认关闭。</li><li>Tailscale：支持使用 Peer Relay，也可让 Mac 作为 Peer Relay。状态页新增中继会话、诊断信息和握手协议显示。节点菜单新增「删除授权」，空闲保活默认改为 0，连接后持续在线。</li><li>出站网口：可为节点指定 Wi‑Fi、以太网或自定义网口，并设置指定网口不可用时是否允许改用其他接口。Dashboard 请求详情会显示实际出站网口及其变化。</li><li>界面与导入：首页流量图可在折线图和柱状图之间切换。新增 VPN 异常断开通知。添加节点时可粘贴 URI 或从图片识别二维码，添加节点订阅时也可从图片读取链接。</li><li>协议与规则：Hysteria 2 新增 ALPN 设置，分享链接可保留多端口、跳跃间隔和证书指纹。调整了 gRPC、XHTTP 和 Hysteria 2 的接收窗口或流控，优化 AND、OR、NOT 逻辑规则的解析和匹配，并修复脚本处理二进制请求或响应体的问题。</li><li>配置兼容性：移除 [IP Rewrite]。旧配置含该段时会报解析错误，旧插件里的该段会被跳过。</li></ul>]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:12:18 -0000</pubDate>
+      <enclosure url="https://github.com/Loon0x00/Loon4Mac/releases/download/0.6.0(1029)/Loon-0.6.0-beta-1029.dmg" length="67966775" type="application/octet-stream" sparkle:edSignature="QfYXbhBiaTxuguHm83PTmxaIf7Uye36azLqW9HYZd8rWtRJhXkOrtmPTC8BAN1Ip7IWjqRTojTm/hEYnejcHBw=="/>
+    </item>
+    <item>
       <title>Version 0.5.0 alpha (Build 1023)</title><link>https://nsloon.app</link>
       <sparkle:version>1023</sparkle:version><sparkle:shortVersionString>0.5.0(1023)</sparkle:shortVersionString>
       <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1023</sparkle:releaseNotesLink>
