@@ -8,6 +8,15 @@
 
     <!-- 发布新版本时，请将新的 item 插在这里，并保留下方的历史 item。 -->
     <item>
+      <title>Version 0.6.0 alpha (Build 1030)</title><link>https://nsloon.app</link>
+      <sparkle:version>1030</sparkle:version><sparkle:shortVersionString>0.6.0(1030)</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1030</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>Tailscale 网络接口 Crash bugfix</li></ul>]]></description>
+      <pubDate>Mon, 14 Dec 2026 15:11:46 -0000</pubDate>
+      <enclosure url="https://github.com/Loon0x00/Loon4Mac/releases/download/0.6.0(1030)/Loon-0.6.0-beta-1030.dmg" length="67962016" type="application/octet-stream" sparkle:edSignature="+fu3EIQweH1DhVKlLZrJpmhz3egQrEbGtHpzzVRv6Txnlt04fpH0AJBpV7FIJq+wm7sOTNdJt6++p9ZyFNCrBA=="/>
+    </item>
+    <item>
       <title>Version 0.6.0 alpha (Build 1029)</title><link>https://nsloon.app</link>
       <sparkle:version>1029</sparkle:version><sparkle:shortVersionString>0.6.0(1029)</sparkle:shortVersionString>
       <sparkle:releaseNotesLink>https://nsloon.app/Loon4Mac/changelog.html#build-1029</sparkle:releaseNotesLink>
